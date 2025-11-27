@@ -39,7 +39,7 @@ def execute_deep_research_after_approval(query: str) -> str:
     Flow:
     1. Check vector DB for existing context
     2. Route to IT or Pharma specialist agent to execute tools
-    3. Specialist uses: web_search, firecrawl, calculators, yahoo_finance
+    3. Specialist uses: web_search, firecrawl, calculators, perplexity_finance
     4. Save all findings to vector DB
     5. Generate comprehensive report
     
@@ -178,7 +178,7 @@ def _execute_it_specialist(query: str, plan: dict, ticker: str) -> dict:
     
     findings = {}
     
-    from .yahoo_finance import fetch_stock_data, get_financial_statements
+    from .perplexity_finance import fetch_stock_data, get_financial_statements
     from .web_search import search_web
     from .firecrawl_client import crawl_financial_docs
     
@@ -227,7 +227,7 @@ def _execute_pharma_specialist(query: str, plan: dict, ticker: str) -> dict:
     
     findings = {}
     
-    from .yahoo_finance import fetch_stock_data, get_financial_statements
+    from .perplexity_finance import fetch_stock_data, get_financial_statements
     from .web_search import search_web
     from .firecrawl_client import crawl_financial_docs
     

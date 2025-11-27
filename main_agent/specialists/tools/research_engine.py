@@ -180,7 +180,7 @@ class DeepResearchEngine:
     
     def _execute_planned_steps(self, state: ResearchState, tool_steps: List[Dict[str, Any]]):
         """Execute specific tool steps from the research plan."""
-        from .yahoo_finance import fetch_stock_data, get_financial_statements, compare_stocks
+        from .perplexity_finance import fetch_stock_data, get_financial_statements, compare_stocks
         from .calculator import (calculate_pe_ratio, calculate_roe, calculate_profit_margin,
                                 calculate_yoy_growth, calculate_cagr, calculate_rd_intensity)
         from .qdrant_client import search_documents
@@ -328,7 +328,7 @@ class DeepResearchEngine:
         
         # Step 2: Financial data if company-related - ACTUALLY EXECUTE IT
         if research_type in ["company_analysis", "comparative"]:
-            from .yahoo_finance import fetch_stock_data
+            from .perplexity_finance import fetch_stock_data
             step = ResearchStep(
                 step_number=len(state.steps) + 1,
                 action="fetch_financial",

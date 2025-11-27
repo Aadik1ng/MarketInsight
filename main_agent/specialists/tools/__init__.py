@@ -1,7 +1,7 @@
 """Tools package - All research and analysis tools."""
 
 # Financial Data
-from .yahoo_finance import fetch_stock_data, compare_stocks, get_financial_statements
+from .perplexity_finance import fetch_stock_data, compare_stocks, get_financial_statements
 from .calculator import (
     calculate_yoy_growth,
     calculate_cagr,
