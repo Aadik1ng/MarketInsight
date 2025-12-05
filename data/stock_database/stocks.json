@@ -1,0 +1,2507 @@
+{
+  "NIFTY 500": {
+    "name": "Unknown",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WELSPUNLIV": {
+    "name": "Welspun Living Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POONAWALLA": {
+    "name": "Poonawalla Fincorp Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IPCALAB": {
+    "name": "IPCA Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NEULANDLAB": {
+    "name": "Neuland Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ZEEL": {
+    "name": "Zee Entertainment Enterprises Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MOTILALOFS": {
+    "name": "Motilal Oswal Financial Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SRF": {
+    "name": "SRF Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RELINFRA": {
+    "name": "Reliance Infrastructure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KSB": {
+    "name": "Ksb Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FORCEMOT": {
+    "name": "FORCE MOTORS LTD",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LAURUSLABS": {
+    "name": "Laurus Labs Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VBL": {
+    "name": "Varun Beverages Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHOLAHLDNG": {
+    "name": "Cholamandalam Financial Holdings Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABBOTINDIA": {
+    "name": "Abbott India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LEMONTREE": {
+    "name": "Lemon Tree Hotels Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BLS": {
+    "name": "BLS International Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LATENTVIEW": {
+    "name": "Latent View Analytics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KALYANKJIL": {
+    "name": "Kalyan Jewellers India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "M&MFIN": {
+    "name": "Mahindra & Mahindra Financial Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAJAJHLDNG": {
+    "name": "Bajaj Holdings & Investment Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HINDZINC": {
+    "name": "Hindustan Zinc Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "M&M": {
+    "name": "Mahindra & Mahindra Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ELGIEQUIP": {
+    "name": "Elgi Equipments Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PAYTM": {
+    "name": "One 97 Communications Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IIFL": {
+    "name": "IIFL Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GLAXO": {
+    "name": "GlaxoSmithKline Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VTL": {
+    "name": "Vardhman Textiles Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AKUMS": {
+    "name": "Akums Drugs and Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EXIDEIND": {
+    "name": "Exide Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AGARWALEYE": {
+    "name": "Dr. Agarwal's Health Care Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SBFC": {
+    "name": "SBFC Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GRANULES": {
+    "name": "Granules India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RAMCOCEM": {
+    "name": "The Ramco Cements Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CAMPUS": {
+    "name": "Campus Activewear Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAYERCROP": {
+    "name": "Bayer Cropscience Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABCAPITAL": {
+    "name": "Aditya Birla Capital Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AMBER": {
+    "name": "Amber Enterprises India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VEDL": {
+    "name": "Vedanta Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POWERINDIA": {
+    "name": "Hitachi Energy India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VGUARD": {
+    "name": "V-Guard Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GMRAIRPORT": {
+    "name": "GMR AIRPORTS LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ADANIGREEN": {
+    "name": "Adani Green Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RRKABEL": {
+    "name": "R R Kabel Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SCI": {
+    "name": "Shipping Corporation Of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABFRL": {
+    "name": "Aditya Birla Fashion and Retail Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LTIM": {
+    "name": "LTIMindtree Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SWANCORP": {
+    "name": "SWAN CORP LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RADICO": {
+    "name": "Radico Khaitan Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ECLERX": {
+    "name": "eClerx Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDGN": {
+    "name": "Indegene Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ACE": {
+    "name": "Action Construction Equipment Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAHSEAMLES": {
+    "name": "Maharashtra Seamless Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABREL": {
+    "name": "Aditya Birla Real Estate Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HEXT": {
+    "name": "Hexaware Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDHOTEL": {
+    "name": "The Indian Hotels Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HAL": {
+    "name": "Hindustan Aeronautics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ENRIN": {
+    "name": "Siemens Energy India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ADANIENT": {
+    "name": "Adani Enterprises Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUNPHARMA": {
+    "name": "Sun Pharmaceutical Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUMICHEM": {
+    "name": "Sumitomo Chemical India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INTELLECT": {
+    "name": "Intellect Design Arena Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HOMEFIRST": {
+    "name": "Home First Finance Company India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RKFORGE": {
+    "name": "Ramkrishna Forgings Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FEDERALBNK": {
+    "name": "The Federal Bank  Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GESHIP": {
+    "name": "The Great Eastern Shipping Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ELECON": {
+    "name": "Elecon Engineering Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SYNGENE": {
+    "name": "Syngene International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "360ONE": {
+    "name": "360 ONE WAM LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ADANIENSOL": {
+    "name": "Adani Energy Solutions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LTF": {
+    "name": "L&T Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LTTS": {
+    "name": "L&T Technology Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUNDARMFIN": {
+    "name": "Sundaram Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NUVAMA": {
+    "name": "Nuvama Wealth Management Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LTFOODS": {
+    "name": "LT Foods Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PTCIL": {
+    "name": "PTC Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SCHAEFFLER": {
+    "name": "Schaeffler India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "USHAMART": {
+    "name": "Usha Martin Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CYIENT": {
+    "name": "Cyient Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BLUEJET": {
+    "name": "Blue Jet Healthcare Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BIKAJI": {
+    "name": "Bikaji Foods International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IGL": {
+    "name": "Indraprastha Gas Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ZFCVINDIA": {
+    "name": "ZF Commercial Vehicle Control Systems India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NYKAA": {
+    "name": "FSN E-Commerce Ventures Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AJANTPHARM": {
+    "name": "Ajanta Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HEROMOTOCO": {
+    "name": "Hero MotoCorp Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SARDAEN": {
+    "name": "Sarda Energy & Minerals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PGEL": {
+    "name": "PG Electroplast Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JINDALSTEL": {
+    "name": "JINDAL STEEL LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ATGL": {
+    "name": "Adani Total Gas Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JPPOWER": {
+    "name": "Jaiprakash Power Ventures Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAHSCOOTER": {
+    "name": "Maharashtra Scooters Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BANKBARODA": {
+    "name": "Bank of Baroda",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KOTAKBANK": {
+    "name": "Kotak Mahindra Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAPMYINDIA": {
+    "name": "C.E. Info Systems Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHOLAFIN": {
+    "name": "Cholamandalam Investment and Finance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EICHERMOT": {
+    "name": "Eicher Motors Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HINDUNILVR": {
+    "name": "Hindustan Unilever Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ATHERENERG": {
+    "name": "Ather Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HBLENGINE": {
+    "name": "HBL Engineering Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DRREDDY": {
+    "name": "Dr. Reddy's Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HAVELLS": {
+    "name": "Havells India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAJAJ-AUTO": {
+    "name": "Bajaj Auto Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MPHASIS": {
+    "name": "MphasiS Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BALKRISIND": {
+    "name": "Balkrishna Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAILIFE": {
+    "name": "Sai Life Sciences Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABSLAMC": {
+    "name": "Aditya Birla Sun Life AMC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AUBANK": {
+    "name": "AU Small Finance Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ARE&M": {
+    "name": "Amara Raja Energy & Mobility Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PPLPHARMA": {
+    "name": "Piramal Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CCL": {
+    "name": "CCL Products (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AEGISLOG": {
+    "name": "Aegis Logistics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CASTROLIND": {
+    "name": "Castrol India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BDL": {
+    "name": "Bharat Dynamics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HYUNDAI": {
+    "name": "Hyundai Motor India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TRIDENT": {
+    "name": "Trident Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KIMS": {
+    "name": "Krishna Institute of Medical Sciences Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODREJPROP": {
+    "name": "Godrej Properties Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GRSE": {
+    "name": "Garden Reach Shipbuilders & Engineers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ADANIPORTS": {
+    "name": "Adani Ports and Special Economic Zone Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TVSMOTOR": {
+    "name": "TVS Motor Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GICRE": {
+    "name": "General Insurance Corporation of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODREJIND": {
+    "name": "Godrej Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDIANB": {
+    "name": "Indian Bank",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KEI": {
+    "name": "KEI Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CUMMINSIND": {
+    "name": "Cummins India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AARTIIND": {
+    "name": "Aarti Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BANDHANBNK": {
+    "name": "Bandhan Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LUPIN": {
+    "name": "Lupin Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BLUESTARCO": {
+    "name": "Blue Star Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EIHOTEL": {
+    "name": "EIH Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JSWINFRA": {
+    "name": "JSW Infrastructure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EMAMILTD": {
+    "name": "Emami Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAJFINANCE": {
+    "name": "Bajaj Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POLICYBZR": {
+    "name": "PB Fintech Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODIGIT": {
+    "name": "Go Digit General Insurance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KIRLOSBROS": {
+    "name": "Kirloskar Brothers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "YESBANK": {
+    "name": "Yes Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UNITDSPR": {
+    "name": "United Spirits Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ZENSARTECH": {
+    "name": "Zensar Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RELIANCE": {
+    "name": "Reliance Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SBIN": {
+    "name": "State Bank of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COROMANDEL": {
+    "name": "Coromandel International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HONASA": {
+    "name": "Honasa Consumer Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TECHM": {
+    "name": "Tech Mahindra Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INOXWIND": {
+    "name": "Inox Wind Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASTRAZEN": {
+    "name": "AstraZeneca Pharma India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ZYDUSLIFE": {
+    "name": "Zydus Lifesciences Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SONACOMS": {
+    "name": "Sona BLW Precision Forgings Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PGHH": {
+    "name": "Procter & Gamble Hygiene and Health Care Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APLLTD": {
+    "name": "Alembic Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GRAPHITE": {
+    "name": "Graphite India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CIPLA": {
+    "name": "Cipla Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VMM": {
+    "name": "Vishal Mega Mart Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JSWSTEEL": {
+    "name": "JSW Steel Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAGILITY": {
+    "name": "SAGILITY LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GLENMARK": {
+    "name": "Glenmark Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HINDALCO": {
+    "name": "Hindalco Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BRITANNIA": {
+    "name": "Britannia Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RBLBANK": {
+    "name": "RBL Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HONAUT": {
+    "name": "Honeywell Automation India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BHARATFORG": {
+    "name": "Bharat Forge Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CRISIL": {
+    "name": "CRISIL Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HINDCOPPER": {
+    "name": "Hindustan Copper Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KPITTECH": {
+    "name": "KPIT Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PRESTIGE": {
+    "name": "Prestige Estates Projects Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APOLLOHOSP": {
+    "name": "Apollo Hospitals Enterprise Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MOTHERSON": {
+    "name": "Samvardhana Motherson International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EIDPARRY": {
+    "name": "EID Parry India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DATAPATTNS": {
+    "name": "Data Patterns (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DELHIVERY": {
+    "name": "Delhivery Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MEDANTA": {
+    "name": "Global Health Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TORNTPOWER": {
+    "name": "Torrent Power Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APARINDS": {
+    "name": "Apar Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JSWENERGY": {
+    "name": "JSW Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NTPCGREEN": {
+    "name": "NTPC Green Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AMBUJACEM": {
+    "name": "Ambuja Cements Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HAPPSTMNDS": {
+    "name": "Happiest Minds Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UNOMINDA": {
+    "name": "UNO Minda Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BHARTIHEXA": {
+    "name": "Bharti Hexacom Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GPIL": {
+    "name": "Godawari Power And Ispat limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WHIRLPOOL": {
+    "name": "Whirlpool of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDUSINDBK": {
+    "name": "IndusInd Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MANKIND": {
+    "name": "Mankind Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATATECH": {
+    "name": "Tata Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LLOYDSME": {
+    "name": "Lloyds Metals And Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BRIGADE": {
+    "name": "Brigade Enterprises Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COFORGE": {
+    "name": "Coforge Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAXHEALTH": {
+    "name": "Max Healthcare Institute Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODREJCP": {
+    "name": "Godrej Consumer Products Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NEWGEN": {
+    "name": "Newgen Software Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAZDOCK": {
+    "name": "Mazagon Dock Shipbuilders Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATASTEEL": {
+    "name": "Tata Steel Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SBICARD": {
+    "name": "SBI Cards and Payment Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TIMKEN": {
+    "name": "Timken India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ITC": {
+    "name": "ITC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WIPRO": {
+    "name": "Wipro Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DEEPAKNTR": {
+    "name": "Deepak Nitrite Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BATAINDIA": {
+    "name": "Bata India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TCS": {
+    "name": "Tata Consultancy Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PIDILITIND": {
+    "name": "Pidilite Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IGIL": {
+    "name": "International Gemmological Institute (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LT": {
+    "name": "Larsen & Toubro Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JIOFIN": {
+    "name": "Jio Financial Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UTIAMC": {
+    "name": "UTI Asset Management Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FIVESTAR": {
+    "name": "Five-Star Business Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHENNPETRO": {
+    "name": "Chennai Petroleum Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GRASIM": {
+    "name": "Grasim Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MANAPPURAM": {
+    "name": "Manappuram Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LICHSGFIN": {
+    "name": "LIC Housing Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PVRINOX": {
+    "name": "PVR INOX Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NAM-INDIA": {
+    "name": "Nippon Life India Asset Management Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SCHNEIDER": {
+    "name": "Schneider Electric Infrastructure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MARUTI": {
+    "name": "Maruti Suzuki India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TITAN": {
+    "name": "Titan Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASTERDM": {
+    "name": "Aster DM Healthcare Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NIVABUPA": {
+    "name": "Niva Bupa Health Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "OLAELEC": {
+    "name": "Ola Electric Mobility Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SONATSOFTW": {
+    "name": "Sonata Software Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "EMCURE": {
+    "name": "Emcure Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DLF": {
+    "name": "DLF Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NH": {
+    "name": "Narayana Hrudayalaya Ltd.",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DABUR": {
+    "name": "Dabur India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JKTYRE": {
+    "name": "JK Tyre & Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RVNL": {
+    "name": "Rail Vikas Nigam Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NAVINFLUOR": {
+    "name": "Navin Fluorine International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASAHIINDIA": {
+    "name": "Asahi India Glass Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UPL": {
+    "name": "UPL Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ALKEM": {
+    "name": "Alkem Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CANFINHOME": {
+    "name": "Can Fin Homes Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CANBK": {
+    "name": "Canara Bank",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DIXON": {
+    "name": "Dixon Technologies (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CAPLIPOINT": {
+    "name": "Caplin Point Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NIACL": {
+    "name": "The New India Assurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ALOKINDS": {
+    "name": "Alok Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PNB": {
+    "name": "Punjab National Bank",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TMPV": {
+    "name": "Tata Motors Passenger Vehicles Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NTPC": {
+    "name": "NTPC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COLPAL": {
+    "name": "Colgate Palmolive (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IRCTC": {
+    "name": "Indian Railway Catering And Tourism Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAPPHIRE": {
+    "name": "Sapphire Foods India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "METROPOLIS": {
+    "name": "Metropolis Healthcare Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BHEL": {
+    "name": "Bharat Heavy Electricals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HDFCAMC": {
+    "name": "HDFC Asset Management Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KPRMILL": {
+    "name": "K.P.R. Mill Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FORTIS": {
+    "name": "Fortis Healthcare Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASIANPAINT": {
+    "name": "Asian Paints Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ADANIPOWER": {
+    "name": "Adani Power Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ANANDRATHI": {
+    "name": "Anand Rathi Wealth Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JBCHEPHARM": {
+    "name": "JB Chemicals & Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SIGNATURE": {
+    "name": "Signatureglobal (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAJAJHFL": {
+    "name": "Bajaj Housing Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POLYCAB": {
+    "name": "Polycab India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JUBLPHARMA": {
+    "name": "Jubilant Pharmova Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BIOCON": {
+    "name": "Biocon Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ICICIBANK": {
+    "name": "ICICI Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDIGO": {
+    "name": "InterGlobe Aviation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DOMS": {
+    "name": "DOMS Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HDFCBANK": {
+    "name": "HDFC Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ULTRACEMCO": {
+    "name": "UltraTech Cement Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SOLARINDS": {
+    "name": "Solar Industries India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DMART": {
+    "name": "Avenue Supermarts Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GRAVITA": {
+    "name": "Gravita India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BLUEDART": {
+    "name": "Blue Dart Express Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SOBHA": {
+    "name": "Sobha Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RITES": {
+    "name": "RITES Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ZENTEC": {
+    "name": "Zen Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TECHNOE": {
+    "name": "Techno Electric & Engineering Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HCLTECH": {
+    "name": "HCL Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JSL": {
+    "name": "Jindal Stainless Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NAVA": {
+    "name": "NAVA LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TRENT": {
+    "name": "Trent Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UBL": {
+    "name": "United Breweries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AXISBANK": {
+    "name": "Axis Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NESTLEIND": {
+    "name": "Nestle India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BEL": {
+    "name": "Bharat Electronics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NATIONALUM": {
+    "name": "National Aluminium Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IDFCFIRSTB": {
+    "name": "IDFC First Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SIEMENS": {
+    "name": "Siemens Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHAMBLFERT": {
+    "name": "Chambal Fertilizers & Chemicals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NHPC": {
+    "name": "NHPC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CROMPTON": {
+    "name": "Crompton Greaves Consumer Electricals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PCBL": {
+    "name": "PCBL Chemical Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GVT&D": {
+    "name": "GE Vernova T&D India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CERA": {
+    "name": "Cera Sanitaryware Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NMDC": {
+    "name": "NMDC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RAINBOW": {
+    "name": "Rainbow Childrens Medicare Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BAJAJFINSV": {
+    "name": "Bajaj Finserv Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ONGC": {
+    "name": "Oil & Natural Gas Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GILLETTE": {
+    "name": "Gillette India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AADHARHFC": {
+    "name": "Aadhar Housing Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DIVISLAB": {
+    "name": "Divi's Laboratories Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BBTC": {
+    "name": "Bombay Burmah Trading Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DALBHARAT": {
+    "name": "Dalmia Bharat Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SHYAMMETL": {
+    "name": "Shyam Metalics and Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FACT": {
+    "name": "Fertilizers and Chemicals Travancore Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CDSL": {
+    "name": "Central Depository Services (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RECLTD": {
+    "name": "REC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PATANJALI": {
+    "name": "Patanjali Foods Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CEATLTD": {
+    "name": "CEAT Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COALINDIA": {
+    "name": "Coal India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COCHINSHIP": {
+    "name": "Cochin Shipyard Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PHOENIXLTD": {
+    "name": "The Phoenix Mills Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CAMS": {
+    "name": "Computer Age Management Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TORNTPHARM": {
+    "name": "Torrent Pharmaceuticals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FIRSTCRY": {
+    "name": "Brainbees Solutions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RHIM": {
+    "name": "RHI MAGNESITA INDIA LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HUDCO": {
+    "name": "Housing & Urban Development Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CLEAN": {
+    "name": "Clean Science and Technology Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FINCABLES": {
+    "name": "Finolex Cables Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATACONSUM": {
+    "name": "TATA CONSUMER PRODUCTS LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BASF": {
+    "name": "BASF India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INFY": {
+    "name": "Infosys Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LODHA": {
+    "name": "Lodha Developers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ICICIGI": {
+    "name": "ICICI Lombard General Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BANKINDIA": {
+    "name": "Bank of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IREDA": {
+    "name": "Indian Renewable Energy Development Agency Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MUTHOOTFIN": {
+    "name": "Muthoot Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CRAFTSMAN": {
+    "name": "Craftsman Automation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MANYAVAR": {
+    "name": "Vedant Fashions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BALRAMCHIN": {
+    "name": "Balrampur Chini Mills Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IRFC": {
+    "name": "Indian Railway Finance Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATAPOWER": {
+    "name": "Tata Power Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PFIZER": {
+    "name": "Pfizer Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "OFSS": {
+    "name": "Oracle Financial Services Software Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PETRONET": {
+    "name": "Petronet LNG Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CONCOR": {
+    "name": "Container Corporation of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APTUS": {
+    "name": "Aptus Value Housing Finance India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DEEPAKFERT": {
+    "name": "Deepak Fertilizers and Petrochemicals Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IRB": {
+    "name": "IRB Infrastructure Developers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PFC": {
+    "name": "Power Finance Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NAUKRI": {
+    "name": "Info Edge (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PNBHOUSING": {
+    "name": "PNB Housing Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IFCI": {
+    "name": "IFCI Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAREGAMA": {
+    "name": "Saregama India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDIAMART": {
+    "name": "Indiamart Intermesh Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UNIONBANK": {
+    "name": "Union Bank of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NBCC": {
+    "name": "NBCC (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AIAENG": {
+    "name": "AIA Engineering Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BOSCHLTD": {
+    "name": "Bosch Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ATUL": {
+    "name": "Atul Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ICICIPRULI": {
+    "name": "ICICI Prudential Life Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DEVYANI": {
+    "name": "Devyani International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MMTC": {
+    "name": "MMTC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KFINTECH": {
+    "name": "Kfin Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JUBLINGREA": {
+    "name": "Jubilant Ingrevia Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LICI": {
+    "name": "Life Insurance Corporation Of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TRITURBINE": {
+    "name": "Triveni Turbine Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "THERMAX": {
+    "name": "Thermax Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "3MINDIA": {
+    "name": "3M India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUPREMEIND": {
+    "name": "Supreme Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BHARTIARTL": {
+    "name": "Bharti Airtel Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ETERNAL": {
+    "name": "ETERNAL LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BEML": {
+    "name": "BEML Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CONCORDBIO": {
+    "name": "Concord Biotech Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NATCOPHARM": {
+    "name": "Natco Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "OBEROIRLTY": {
+    "name": "Oberoi Realty Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JMFINANCIL": {
+    "name": "JM Financial Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAMMAANCAP": {
+    "name": "Sammaan Capital Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "UCOBANK": {
+    "name": "UCO Bank",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "REDINGTON": {
+    "name": "Redington Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IDBI": {
+    "name": "IDBI Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KPIL": {
+    "name": "Kalpataru Projects International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AFFLE": {
+    "name": "Affle 3i Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IRCON": {
+    "name": "Ircon International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RPOWER": {
+    "name": "Reliance Power Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IKS": {
+    "name": "Inventurus Knowledge Solutions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JBMA": {
+    "name": "JBM Auto Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATAELXSI": {
+    "name": "Tata Elxsi Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "STARHEALTH": {
+    "name": "Star Health and Allied Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IEX": {
+    "name": "Indian Energy Exchange Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MRF": {
+    "name": "MRF Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDUSTOWER": {
+    "name": "Indus Towers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APOLLOTYRE": {
+    "name": "Apollo Tyres Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SAIL": {
+    "name": "Steel Authority of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AWL": {
+    "name": "AWL Agri Business Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATACHEM": {
+    "name": "Tata Chemicals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "APLAPOLLO": {
+    "name": "APL Apollo Tubes Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RCF": {
+    "name": "Rashtriya Chemicals and Fertilizers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASHOKLEY": {
+    "name": "Ashok Leyland Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CENTRALBK": {
+    "name": "Central Bank of India",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BERGEPAINT": {
+    "name": "Berger Paints (I) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODREJAGRO": {
+    "name": "Godrej Agrovet Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GLAND": {
+    "name": "Gland Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WAAREEENER": {
+    "name": "Waaree Energies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BSE": {
+    "name": "BSE Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CENTURYPLY": {
+    "name": "Century Plyboards (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ESCORTS": {
+    "name": "Escorts Kubota Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JUBLFOOD": {
+    "name": "Jubilant Foodworks Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "OIL": {
+    "name": "Oil India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHALET": {
+    "name": "Chalet Hotels Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BSOFT": {
+    "name": "BIRLASOFT LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IOB": {
+    "name": "Indian Overseas Bank",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KIRLOSENG": {
+    "name": "Kirloskar Oil Engines Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CESC": {
+    "name": "CESC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ACC": {
+    "name": "ACC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FINPIPE": {
+    "name": "Finolex Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PIIND": {
+    "name": "PI Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SKFINDIA": {
+    "name": "SKF India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VIJAYA": {
+    "name": "Vijaya Diagnostic Centre Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KAYNES": {
+    "name": "Kaynes Technology India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FSL": {
+    "name": "Firstsource Solutions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PERSISTENT": {
+    "name": "Persistent Systems Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MINDACORP": {
+    "name": "Minda Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "THELEELA": {
+    "name": "Leela Palaces Hotels & Resorts Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KAJARIACER": {
+    "name": "Kajaria Ceramics Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CHOICEIN": {
+    "name": "Choice International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HEG": {
+    "name": "HEG Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "J&KBANK": {
+    "name": "The Jammu & Kashmir Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CGPOWER": {
+    "name": "CG Power and Industrial Solutions Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IOC": {
+    "name": "Indian Oil Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HINDPETRO": {
+    "name": "Hindustan Petroleum Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ACMESOLAR": {
+    "name": "Acme Solar Holdings Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABB": {
+    "name": "ABB India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ERIS": {
+    "name": "Eris Lifesciences Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "OLECTRA": {
+    "name": "Olectra Greentech Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MGL": {
+    "name": "Mahanagar Gas Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SHREECEM": {
+    "name": "SHREE CEMENT LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NUVOCO": {
+    "name": "Nuvoco Vistas Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NETWEB": {
+    "name": "Netweb Technologies India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ITCHOTELS": {
+    "name": "ITC Hotels Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INDIACEM": {
+    "name": "The India Cements Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SHRIRAMFIN": {
+    "name": "Shriram Finance Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POWERGRID": {
+    "name": "Power Grid Corporation of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AUROPHARMA": {
+    "name": "Aurobindo Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DCMSHRIRAM": {
+    "name": "DCM Shriram Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HDFCLIFE": {
+    "name": "HDFC Life Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MSUMI": {
+    "name": "Motherson Sumi Wiring India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "FLUOROCHEM": {
+    "name": "Gujarat Fluorochemicals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KARURVYSYA": {
+    "name": "Karur Vysya Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "IDEA": {
+    "name": "Vodafone Idea Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TITAGARH": {
+    "name": "TITAGARH RAIL SYSTEMS LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CUB": {
+    "name": "City Union Bank Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MAHABANK": {
+    "name": "Bank of Maharashtra",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MRPL": {
+    "name": "Mangalore Refinery and Petrochemicals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SJVN": {
+    "name": "SJVN Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ANANTRAJ": {
+    "name": "Anant Raj Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ITI": {
+    "name": "ITI Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CARBORUNIV": {
+    "name": "Carborundum Universal Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATACOMM": {
+    "name": "Tata Communications Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUZLON": {
+    "name": "Suzlon Energy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GUJGASLTD": {
+    "name": "Gujarat Gas Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AFCONS": {
+    "name": "Afcons Infrastructure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PREMIERENE": {
+    "name": "Premier Energies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ALKYLAMINE": {
+    "name": "Alkyl Amines Chemicals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "BPCL": {
+    "name": "Bharat Petroleum Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CGCL": {
+    "name": "Capri Global Capital Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MARICO": {
+    "name": "Marico Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MFSL": {
+    "name": "Max Financial Services Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUNDRMFAST": {
+    "name": "Sundram Fasteners Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ENGINERSIN": {
+    "name": "Engineers India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AAVAS": {
+    "name": "Aavas Financiers Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LINDEINDIA": {
+    "name": "Linde India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JYOTHYLAB": {
+    "name": "Jyothy Labs Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HSCL": {
+    "name": "Himadri Speciality Chemical Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ENDURANCE": {
+    "name": "Endurance Technologies Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "HFCL": {
+    "name": "HFCL Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WELCORP": {
+    "name": "Welspun Corp Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VOLTAS": {
+    "name": "Voltas Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JWL": {
+    "name": "Jupiter Wagons Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "COHANCE": {
+    "name": "Cohance Lifesciences Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JKCEMENT": {
+    "name": "JK Cement Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SBILIFE": {
+    "name": "SBI Life Insurance Company Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SUNTV": {
+    "name": "Sun TV Network Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "POLYMED": {
+    "name": "Poly Medicure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AEGISVOPAK": {
+    "name": "Aegis Vopak Terminals Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NLCINDIA": {
+    "name": "NLC India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TATAINVEST": {
+    "name": "Tata Investment Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TBOTEK": {
+    "name": "TBO Tek Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TIINDIA": {
+    "name": "Tube Investments of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TEJASNET": {
+    "name": "Tejas Networks Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "VENTIVE": {
+    "name": "Ventive Hospitality Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "KEC": {
+    "name": "KEC International Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NCC": {
+    "name": "NCC Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PRAJIND": {
+    "name": "Praj Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ABLBL": {
+    "name": "Aditya Birla Lifestyle Brands Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TRIVENI": {
+    "name": "Triveni Engineering & Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "LALPATHLAB": {
+    "name": "Dr. Lal Path Labs Ltd.",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TTML": {
+    "name": "Tata Teleservices (Maharashtra) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "NSLNISP": {
+    "name": "NMDC Steel Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ANGELONE": {
+    "name": "Angel One Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "RAILTEL": {
+    "name": "Railtel Corporation Of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ASTRAL": {
+    "name": "Astral Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AIIL": {
+    "name": "Authum Investment & Infrastructure Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "PAGEIND": {
+    "name": "Page Industries Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GODFRYPHLP": {
+    "name": "Godfrey Phillips India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "DBREALTY": {
+    "name": "Valor Estate Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GSPL": {
+    "name": "Gujarat State Petronet Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "INOXINDIA": {
+    "name": "INOX India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SWIGGY": {
+    "name": "Swiggy Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JYOTICNC": {
+    "name": "Jyoti CNC Automation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "CREDITACC": {
+    "name": "CREDITACCESS GRAMEEN LIMITED",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "JINDALSAW": {
+    "name": "Jindal Saw Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GMDCLTD": {
+    "name": "Gujarat Mineral Development Corporation Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "AKZOINDIA": {
+    "name": "Akzo Nobel India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "MCX": {
+    "name": "Multi Commodity Exchange of India Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "SYRMA": {
+    "name": "Syrma SGS Technology Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "WOCKPHARMA": {
+    "name": "Wockhardt Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "ONESOURCE": {
+    "name": "Onesource Specialty Pharma Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "GAIL": {
+    "name": "GAIL (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  },
+  "TARIL": {
+    "name": "Transformers And Rectifiers (India) Limited",
+    "sector": "Unknown",
+    "exchange": "NSE"
+  }
+}
