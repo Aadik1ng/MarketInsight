@@ -1,0 +1,106 @@
+# RSS Feed Sources Configuration
+# Indian Financial News Sources
+
+sources:
+  # High Priority - Major Financial News
+  - name: MoneyControl Latest
+    url: https://www.moneycontrol.com/rss/latestnews.xml
+    category: general
+    priority: high
+    enabled: true
+
+  - name: MoneyControl Markets
+    url: https://www.moneycontrol.com/rss/marketreports.xml
+    category: markets
+    priority: high
+    enabled: true
+
+  - name: Economic Times Markets
+    url: https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    category: markets
+    priority: high
+    enabled: true
+
+  - name: Economic Times Stocks
+    url: https://economictimes.indiatimes.com/markets/stocks/rssfeeds/2146842.cms
+    category: stocks
+    priority: high
+    enabled: true
+
+  # Medium Priority - Business News
+  - name: Business Standard Top Stories
+    url: https://www.business-standard.com/rss/home_page_top_stories.rss
+    category: general
+    priority: medium
+    enabled: true
+
+  - name: Business Standard Markets
+    url: https://www.business-standard.com/rss/markets-106.rss
+    category: markets
+    priority: medium
+    enabled: true
+
+  - name: LiveMint Homepage
+    url: https://www.livemint.com/rss/homepage
+    category: general
+    priority: medium
+    enabled: true
+
+  - name: LiveMint Markets
+    url: https://www.livemint.com/rss/markets
+    category: markets
+    priority: medium
+    enabled: true
+
+  - name: Financial Express
+    url: https://www.financialexpress.com/feed/
+    category: general
+    priority: medium
+    enabled: true
+
+  # Exchange Announcements - Critical
+  - name: NSE Corporate Announcements
+    url: https://www.nseindia.com/rss/corporate_announcements.xml
+    category: corporate
+    priority: critical
+    enabled: false # Requires special headers and anti-bot handling
+
+  - name: BSE Corporate Announcements
+    url: https://www.bseindia.com/rss/corporate_announcements.xml
+    category: corporate
+    priority: critical
+    enabled: false # May need special handling
+
+  # Regulatory - Critical
+  - name: RBI Press Releases
+    url: https://www.rbi.org.in/Scripts/RssFeeds.aspx
+    category: regulatory
+    priority: critical
+    enabled: true
+
+  - name: SEBI Press Releases
+    url: https://www.sebi.gov.in/sebiweb/rss/press.xml
+    category: regulatory
+    priority: critical
+    enabled: false # May need special handling
+
+  # Sector Specific
+  - name: Trade Brains
+    url: https://tradebrains.in/feed/
+    category: trading
+    priority: low
+    enabled: true
+
+  - name: Investing.com India
+    url: https://in.investing.com/rss/news.rss
+    category: markets
+    priority: low
+    enabled: true
+
+# Polling Configuration
+polling:
+  interval_minutes: 15
+  max_articles_per_source: 50
+  timeout_seconds: 30
+  retry_attempts: 3
+  retry_delay_seconds: 5
