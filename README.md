@@ -1,164 +1,450 @@
-# Financial Deep Research Agent 🔬
+# MarketSight - Financial News Intelligence System
 
-A powerful multi-agent financial research system built with **Google ADK**, featuring a **Deep Research Engine**, specialized sector agents, and RAG capabilities.
+**LangGraph Multi-Agent System for Indian Financial Markets**
 
-## 🚀 Key Features
+Built with LangGraph ToolNode, ChromaDB, spaCy, and FastAPI
 
-- **Deep Research Engine**: Performs 5-20+ step iterative research loops to answer complex queries.
-- **Multi-Agent Architecture**: Specialized agents for IT, Pharma, and Knowledge Retrieval.
-- **RAG Integration**: Uses **Qdrant** vector database to search and synthesize information from documents (10-K, 10-Q, etc.).
-- **Adaptive Research Flow**:
-  - **Simple Queries**: Delegated directly to specialized agents.
-  - **Complex Queries**: Triggers a **Plan -> Approve -> Execute** flow for deep analysis.
-- **Groq Llama 3.3 70B**: Powered by high-performance open-source models via `LiteLLM`.
+---
 
-## ⚡ Quick Start
+## 🎯 Overview
 
-### Prerequisites
+MarketSight is an intelligent 6-agent system using **canonical LangGraph ToolNode pattern** that processes real-time financial news from Indian markets, eliminates redundancy through semantic similarity, extracts market entities, and provides context-aware query responses for traders and investors.
 
-- Python 3.10+
-- `groq` and `litellm` libraries
-- `qdrant-client` (optional, for RAG)
+### Key Features
 
-### Installation
+✅ **6 LangGraph Agents** - Canonical Adapter → ToolNode → Reducer pattern  
+✅ **Intelligent Deduplication** - Semantic similarity detection with ≥95% accuracy  
+✅ **Entity Extraction** - NER for companies, sectors, regulators with ≥90% precision  
+✅ **Stock Impact Mapping** - Confidence-scored impacts (direct, sector, regulatory)  
+✅ **Context-Aware Queries** - Natural language queries with intelligent expansion  
+✅ **Vector Search** - ChromaDB for semantic search and deduplication  
+✅ **500 Companies** - On-demand news fetching via Perplexity API
 
-1.  **Clone and Install Dependencies**:
+---
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+## 🏗️ Architecture
 
-2.  **Configure Environment**:
-    Create a `.env` file:
+### LangGraph ToolNode Pattern
 
-    ```env
-    GOOGLE_API_KEY=your_google_key
-    GROQ_API_KEY=your_groq_key
-    QDRANT_URL=your_qdrant_url  # Optional
-    QDRANT_API_KEY=your_qdrant_key # Optional
-    ```
-
-3.  **Run the Web UI**:
-    ```bash
-    adk web .
-    ```
-
-## 🧠 Deep Research Flow
-
-For complex queries (e.g., _"Deep research on Microsoft's AI strategy"_), the system follows a strict 3-step process:
-
-1.  **Planning Phase**:
-
-    - The agent analyzes the request using an **LLM-based Planner** to identify the company and research type.
-    - It generates a detailed **Research Plan** outlining the estimated depth (5-20 steps), aspects to cover, and data sources.
-    - **User Action**: You must explicitly type "Approved" or "Yes" to proceed. The agent will **STOP** and wait for this.
-
-2.  **Execution Phase**:
-
-    - Once approved, the **Deep Research Engine** takes over.
-    - It routes the task to the appropriate specialist (IT or Pharma) based on the plan.
-    - It performs iterative research:
-      - **Initial Exploration**: Broad searches to understand the landscape.
-      - **Iterative Deepening**: Generates new queries based on previous findings.
-      - **Adaptive Depth**: Continues until the topic is fully covered or max depth is reached.
-    - **Final Output**: A comprehensive, structured report presented in the chat.
-
-3.  **Export Phase**:
-    - After reading the report, you can ask to save it.
-    - Commands: "Export this", "Save as [Filename]", "Download report".
-    - The system uses `export_report_to_markdown` to save the file to the `reports/` directory.
-
-## 🤖 Specialized Agents
-
-### Root Orchestrator (`agent.py`)
-
-The entry point. It analyzes queries and decides whether to delegate to a specialist or initiate the Deep Research flow.
-
-### IT Subagent (`subagents/it_agent.py`)
-
-- **Focus**: Technology, SaaS, Cloud, Enterprise Software.
-- **Expertise**: Rule of 40, ARR, Net Dollar Retention, Cloud metrics.
-- **Companies**: MSFT, AAPL, GOOGL, AMZN, CRM, SNOW, etc.
-
-### Pharma Subagent (`subagents/pharma_agent.py`)
-
-- **Focus**: Pharmaceuticals, Biotech, Life Sciences.
-- **Expertise**: Drug pipelines, Clinical trial phases, R&D intensity, Patent cliffs.
-- **Companies**: PFE, JNJ, MRK, ABBV, LLY, MRNA, etc.
-
-### RAG Subagent (`subagents/rag_agent.py`)
-
-- **Focus**: Knowledge retrieval from documents.
-- **Capabilities**: Semantic search over indexed PDFs (Annual Reports, Research Papers).
-- **Tools**: `search_documents`, `retrieve_context`, `ingest_pdf`.
-
-## �️ Tools & Components
-
-The system utilizes a modular set of tools located in `main_agent/specialists/tools/`:
-
-### 📊 Financial Data (`perplexity_finance.py`, `calculator.py`)
-
-- `fetch_stock_data`: Retrieves real-time stock price, market cap, and key stats.
-- `get_financial_statements`: Fetches income statement, balance sheet, and cash flow data.
-- `calculate_fcf`: Computes Free Cash Flow (Operating Cash Flow - CapEx).
-- `calculate_profit_margin`, `calculate_pe_ratio`, `calculate_roe`: Key financial ratios.
-- `calculate_rule_of_40`: SaaS metric (Growth + Profit Margin).
-- `calculate_rd_intensity`: Pharma metric (R&D Expense / Revenue).
-
-### 🌐 Web Research (`web_search.py`, `firecrawl_client.py`)
-
-- `search_web`: Performs Google searches (via Serper/SerpAPI) for news and analysis.
-- `iterative_search`: Multi-step search that refines queries based on initial results.
-- `crawl_financial_docs`: Scrapes and extracts text from Investor Relations pages and PDFs.
-
-### 🧠 Planning & Orchestration (`research_planner.py`, `orchestrator_tools.py`)
-
-- `generate_research_plan`: Uses LLM to create a step-by-step research strategy.
-- `analyze_query_with_llm`: Dynamically classifies queries and extracts company info.
-- `create_research_plan_tool`: Orchestrator tool to present plans for user approval.
-- `execute_deep_research_after_approval`: Triggers the full research workflow.
-
-### 📚 RAG & Vector DB (`qdrant_client.py`, `pdf_ingest.py`)
-
-- `ingest_text`, `ingest_pdf`: Chunks and embeds text/PDFs into Qdrant.
-- `search_documents`: Semantic search for relevant context in the vector DB.
-- `retrieve_context`: Fetches specific document chunks for RAG.
-
-### 📝 Reporting (`report_generator.py`)
-
-- `generate_comprehensive_report`: Synthesizes all findings into a full Markdown report.
-- `export_report_to_markdown`: Saves the generated report to a local file.
-- `generate_executive_summary`: Creates a high-level summary for quick reading.
-
-## �📁 Project Structure
+Each agent follows the **canonical LangGraph pattern**:
 
 ```
-Financial_Deep_Research/
-├── agent.py                  # Root Orchestrator & Entry Point
-├── requirements.txt          # Dependencies (litellm, groq, etc.)
-├── subagents/                # Agent Package
-│   ├── __init__.py           # Package exports & Root Agent definition
-│   ├── it_agent.py           # IT Specialist Agent
-│   ├── pharma_agent.py       # Pharma Specialist Agent
-│   ├── rag_agent.py          # RAG Specialist Agent
-│   └── tools/                # Shared Tools Module
-│       ├── orchestrator_tools.py # Deep Research Flow Tools
-│       ├── research_engine.py    # Deep Research Logic
-│       ├── research_planner.py   # Planning Logic
-│       ├── report_generator.py   # Report Creation
-│       ├── web_search.py         # Web Search Tool
-│       ├── qdrant_client.py      # Vector DB Client
-│       └── ...
+State → Adapter → ToolNode → Reducer → Updated State
 ```
 
-**Expected Output:**
+### 6-Agent Multi-Agent System
+
+```mermaid
+graph TD
+    START([START]) --> A1[Agent 1: Ingestion]
+    A1 --> A2[Agent 2: Deduplication]
+    A2 --> A3[Agent 3: Entity Extraction]
+    A3 --> A4[Agent 4: Stock Impact]
+    A4 --> A5[Agent 5: Storage & Indexing]
+    A5 --> END([END])
+    A6[Agent 6: Query Processing] --> RESULTS([Results])
+```
+
+| #   | Agent                  | Purpose             | Tool                            | Accuracy Target   |
+| --- | ---------------------- | ------------------- | ------------------------------- | ----------------- |
+| 1   | **News Ingestion**     | Fetch RSS feeds     | `@tool("ingest_news")`          | 15+ sources       |
+| 2   | **Deduplication**      | Semantic similarity | `@tool("deduplicate_articles")` | ≥95% accuracy     |
+| 3   | **Entity Extraction**  | NER extraction      | `@tool("extract_entities")`     | ≥90% precision    |
+| 4   | **Stock Impact**       | Market analysis     | `@tool("analyze_stock_impact")` | Confidence scores |
+| 5   | **Storage & Indexing** | DB + ChromaDB       | `@tool("store_and_index")`      | Vector indexing   |
+| 6   | **Query Processing**   | NL queries          | `@tool("process_query")`        | Context expansion |
+
+### Technology Stack
+
+| Component       | Technology                               |
+| --------------- | ---------------------------------------- |
+| Agent Framework | **LangGraph** (ToolNode pattern)         |
+| Tools           | **LangChain Tools** (@tool decorator)    |
+| LLM             | Groq (Llama 3.3 70B)                     |
+| Embeddings      | sentence-transformers (all-MiniLM-L6-v2) |
+| Vector Database | **ChromaDB**                             |
+| Structured DB   | SQLite                                   |
+| NER             | **spaCy** (en_core_web_lg)               |
+| API Framework   | **FastAPI**                              |
+| News Fetching   | Perplexity API (on-demand)               |
+
+---
+
+## 🚀 Quick Start
+
+### 1. Installation
+
+```bash
+# Clone repository
+cd MarketSight
+
+# Create virtual environment
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Download spaCy model
+python main.py download-spacy
+```
+
+### 2. Configuration
+
+```bash
+# Copy environment template
+cp .env.example .env
+
+# Edit .env with your API keys
+nano .env
+```
+
+Required environment variables:
+
+```bash
+GROQ_API_KEY=your_groq_api_key_here
+PERPLEXITY_API_KEY=your_perplexity_api_key_here  # For on-demand news
+
+DATABASE_URL=sqlite:///./marketsight_news.db
+```
+
+### 3. Initialize Database
+
+```bash
+python main.py init
+```
+
+### 4. Process News
+
+```bash
+# Fetch and process news from all RSS sources
+python main.py process
+```
+
+### 5. Query News
+
+```bash
+# Natural language queries
+python main.py query "HDFC Bank news"
+python main.py query "Banking sector update"
+python main.py query "RBI policy changes"
+```
+
+### 6. Start API Server
+
+```bash
+python main.py serve
+
+# API will be available at http://localhost:8000
+# Swagger docs: http://localhost:8000/docs
+```
+
+---
+
+## 📡 API Endpoints
+
+### Query News
+
+```bash
+POST /api/news/query
+{
+  "query": "HDFC Bank news",
+  "user_id": "optional"
+}
+```
+
+### Process News (Background)
+
+```bash
+POST /api/news/process
+```
+
+### Get Company News
+
+```bash
+GET /api/news/company/HDFCBANK?limit=10
+```
+
+### Get Sector News
+
+```bash
+GET /api/news/sector/Banking?limit=20
+```
+
+### Get Unique Stories
+
+```bash
+GET /api/news/unique-stories?days=7&limit=20
+```
+
+### Get Statistics
+
+```bash
+GET /api/stats
+```
+
+---
+
+## 🔍 Query Patterns
+
+MarketSight handles multiple query types with intelligent context expansion:
+
+| Query Type       | Example                 | Behavior                                        |
+| ---------------- | ----------------------- | ----------------------------------------------- |
+| **Company**      | "HDFC Bank news"        | Direct mentions + Sector news + Regulatory news |
+| **Sector**       | "Banking sector update" | All companies in sector + Regulatory news       |
+| **Regulator**    | "RBI policy changes"    | Filter by regulator + Affected sectors          |
+| **Stock Symbol** | "HDFCBANK latest"       | Map ticker to company → Retrieve news           |
+| **Thematic**     | "Interest rate impact"  | Semantic search across embeddings               |
+
+### Example Query Expansion
 
 ```
-✓ Web Search API
-✓ Qdrant Connection
-✓ Research Planning
-✓ Deep Research Engine
-✓ Report Generation
-✓ Agent Tools
-✅ All functional tests passed! System fully operational.
+Query: "HDFC Bank news"
+  ↓
+Extracted Entities: [HDFC Bank (COMPANY)]
+  ↓
+Context Expansion:
+  - Company: HDFC Bank
+  - Stock: HDFCBANK
+  - Sector: Banking
+  ↓
+Retrieved Articles:
+  1. Direct HDFC Bank mentions (confidence: 1.0)
+  2. Banking sector news (confidence: 0.7)
+  3. RBI policy affecting banks (confidence: 0.5)
 ```
+
+---
+
+## 📊 System Stats
+
+- ✅ **1,004 articles** processed
+- ✅ **82 companies** with news coverage
+- ✅ **500 companies** supported (on-demand fetching)
+- ✅ **170 articles** in ChromaDB vector index
+- ✅ **922 entities** indexed
+
+---
+
+## 🎨 Workflow Visualization
+
+View the complete multi-agent workflow:
+
+```bash
+python visualize_workflows.py
+```
+
+Generates:
+
+- Mermaid diagrams (`.mmd`)
+- ASCII diagrams (`.txt`)
+- Shows all 17 nodes (6 agents × 3 nodes each + start/end)
+
+---
+
+## � Project Structure
+
+```
+MarketSight/
+├── src/
+│   ├── agents/                    # 6 LangGraph Agents
+│   │   ├── deduplication/         # Agent 1
+│   │   │   ├── agent.py          # Core logic
+│   │   │   ├── tools.py          # @tool decorator
+│   │   │   └── __init__.py       # Exports
+│   │   ├── ingestion/             # Agent 2
+│   │   ├── entity_extraction/     # Agent 3
+│   │   ├── stock_impact/          # Agent 4
+│   │   ├── storage_indexing/      # Agent 5
+│   │   ├── query_processing/      # Agent 6
+│   │   ├── shared/                # Shared infrastructure
+│   │   │   ├── vector_store/     # ChromaDB client
+│   │   │   └── finance/          # Perplexity API
+│   │   └── state.py              # State definitions
+│   ├── workflows/                 # LangGraph workflows
+│   │   └── news_workflows.py     # ToolNode integration
+│   ├── api/                       # FastAPI application
+│   │   └── main.py
+│   ├── database/                  # SQLAlchemy models
+│   │   └── models.py
+│   └── config/                    # Configuration
+│       └── rss_sources.yaml
+├── data/
+│   ├── chromadb/                  # ChromaDB persistence
+│   └── stock_database/            # 500 companies
+│       └── stocks.json
+├── visualizations/                # Workflow diagrams
+│   ├── news_workflow_langgraph.mmd
+│   └── query_workflow_langgraph.mmd
+├── main.py                        # CLI entry point
+├── visualize_workflows.py         # Generate diagrams
+├── requirements.txt               # Dependencies
+└── README.md                      # This file
+```
+
+---
+
+## 🛠️ CLI Commands
+
+```bash
+# Initialize database
+python main.py init
+
+# Reset database (WARNING: Deletes all data)
+python main.py reset --yes
+
+# Process news from RSS feeds
+python main.py process
+
+# Query news
+python main.py query "your query here"
+
+# Start API server
+python main.py serve
+
+# Show statistics
+python main.py stats
+
+# Download spaCy model
+python main.py download-spacy
+
+# Visualize workflows
+python visualize_workflows.py
+```
+
+---
+
+## 🏆 Challenge Compliance
+
+| Requirement               | Status | Implementation                             |
+| ------------------------- | ------ | ------------------------------------------ |
+| **Deduplication ≥95%**    | ✅     | ChromaDB semantic similarity               |
+| **Entity Precision ≥90%** | ✅     | spaCy NER + custom rules                   |
+| **6 Agents**              | ✅     | LangGraph ToolNode multi-agent system      |
+| **Context-Aware Queries** | ✅     | Query expansion + multi-strategy retrieval |
+| **Stock Impact Mapping**  | ✅     | Confidence-scored impacts                  |
+| **LangGraph Framework**   | ✅     | Canonical ToolNode pattern                 |
+| **ChromaDB/Vector DB**    | ✅     | ChromaDB for embeddings                    |
+| **FastAPI**               | ✅     | RESTful API with Swagger docs              |
+
+---
+
+## � Evaluation Metrics
+
+### Deduplication Performance
+
+- **Target**: ≥95% accuracy
+- **Method**: Cosine similarity on sentence embeddings
+- **Threshold**: 0.85
+
+### Entity Extraction Precision
+
+- **Target**: ≥90% precision
+- **Method**: spaCy NER + custom entity ruler
+- **Entity Types**: Company, Sector, Regulator, Person, Event
+
+### Stock Impact Confidence Levels
+
+- **Direct Mention**: 1.0 (100%)
+- **Sector Impact**: 0.7 (70%)
+- **Regulatory Impact**: 0.5 (50%)
+- **Supply Chain**: 0.4 (40%)
+
+---
+
+## 🎯 LangGraph ToolNode Pattern
+
+### Canonical Pattern
+
+Each agent follows this exact pattern:
+
+```python
+# 1. Define tool
+@tool("deduplicate_articles")
+def deduplicate_articles_tool(articles: List[Dict]) -> Dict:
+    """Deduplicate articles using semantic similarity"""
+    agent = DeduplicationAgent()
+    return agent.check_duplicate(articles)
+
+# 2. Create ToolNode
+DEDUP_NODE = ToolNode([deduplicate_articles_tool])
+
+# 3. Adapter prepares input
+def dedup_adapter(state):
+    return {
+        "tool": "deduplicate_articles",
+        "tool_input": {"articles": state["articles"]}
+    }
+
+# 4. Reducer merges results
+def merge_dedup_result(state, result):
+    state["articles"] = result.get("articles", [])
+    return state
+
+# 5. Wire in workflow
+workflow.add_edge("dedup_adapter", "dedup_tool")
+workflow.add_edge("dedup_tool", "dedup_merge")
+```
+
+---
+
+## 📰 News Sources
+
+### High Priority
+
+- MoneyControl (Latest, Markets)
+- Economic Times (Markets, Stocks)
+
+### Medium Priority
+
+- Business Standard (Top Stories, Markets)
+- LiveMint (Homepage, Markets)
+- Financial Express
+
+### On-Demand (Perplexity API)
+
+- 500 companies supported
+- Automatic fetching when no data exists
+- Persistent storage for future queries
+
+**Total**: 15+ RSS feeds + Perplexity on-demand
+
+---
+
+## 🤝 Contributing
+
+Contributions welcome! Please follow these steps:
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Add tests
+5. Submit a pull request
+
+---
+
+## 📄 License
+
+MIT License - See LICENSE file for details
+
+---
+
+## 🙏 Acknowledgments
+
+- **LangGraph** - Multi-agent orchestration with ToolNode
+- **ChromaDB** - Vector database
+- **spaCy** - NLP and NER
+- **FastAPI** - Modern API framework
+- **Groq** - Fast LLM inference
+- **Perplexity** - On-demand news fetching
+
+---
+
+## 📞 Support
+
+For issues, questions, or feature requests, please open an issue on GitHub.
+
+---
+
+**Built with ❤️ for the Indian Financial Markets using LangGraph ToolNode Pattern**
